@@ -1,0 +1,89 @@
+.user-edit-container {
+  display: flex;
+}
+
+.user-edit-wrapper {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  flex-grow: 1;
+}
+
+.user-edit-title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+  font-size: 24px;
+}
+
+.user-edit-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.user-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.user-edit-field label {
+  font-weight: bold;
+  color: #333;
+}
+
+.user-edit-input,
+.user-edit-select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.user-edit-input:focus,
+.user-edit-select:focus {
+  border-color: #007bff;
+}
+
+.user-edit-input[readonly] {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.user-edit-img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 1px solid #ccc;
+}
+
+.user-edit-loading,
+.user-edit-error,
+.user-edit-nodata {
+  text-align: center;
+  font-size: 18px;
+  padding: 20px;
+}
+
+.user-edit-loading {
+  color: #666;
+}
+
+.user-edit-error {
+  color: red;
+}
+
+.user-edit-nodata {
+  color: #666;
+}

@@ -1,0 +1,16 @@
+body {
+  margin: 0;
+  font-family: 'Open Sans', sans-serif;
+  background-color: #1e1e2f;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: #9a9a9a;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ffffff;
+}
